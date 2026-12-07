@@ -1,0 +1,19 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.xlsx
+*.csv
+*.zip
+.Rhistory
+.RData
+Bases/sih/dbc/
+*dbc
+*duckdb
+Bases/sih/duckdb/
+*dbc
+*duckdb
+
+#Ignorar arquivos na pasta bases gerais
+Bases Gerais/
+.positai

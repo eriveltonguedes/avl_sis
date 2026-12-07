@@ -1,0 +1,8 @@
+baixar_dbc_sim Serva para baixar os dbcs de todas as naturezas
+
+criacao_base_sim Empilhamento, tratamento e salvo como duckdb
+
+
+
+
+As rotinas com prefixo função são as funções que executam as tarefas necessárias.

@@ -1,0 +1,4 @@
+baixar_dbc_sih é a função para baixar os dbcs do SIH.
+
+
+funcao_baixar_dbc_sih.R 
