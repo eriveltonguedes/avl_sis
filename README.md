@@ -1,2 +1,15 @@
-Pasta com rotinas utilizadas no tratamento dos microdados dos Sistemas de Informação em Saúde do DataSuS.
-![alt text](https://github.com/hansluhr/SIS/blob/22880172f71b8d7efbfb0c8035aff85b7c835c38/LogoDataSuS.jpg)
+Este repositório reúne os códigos desenvolvidos em R para a elaboração do **Atlas da Violência**, publicação realizada em parceria entre o Instituto de Pesquisa Econômica Aplicada (Ipea) e o Fórum Brasileiro de Segurança Pública (FBSP).
+
+As análises utilizam dados de diversas fontes, principalmente do Sistema de Informações sobre Mortalidade (SIM), do Ministério da Saúde, e contemplam informações sobre os homicídios registrados no Brasil até 2024.
+
+![Atlas da Violência](img/logo_atlas_da_violencia_2026.jpg "Atlas da Violência 2026")
+
+📖 **Publicação:** [Acesse o documento completo](https://repositorio.ipea.gov.br/handle/11058/20521).
+
+📊 **Dados interativos:** Consulte os indicadores e explore as informações no [Portal do Atlas da Violência](https://www.ipea.gov.br/atlasviolencia/).
+
+**Dúvidas, sugestões, problemas ou contribuições?**
+
+Utilize a ferramenta de [Issues do GitHub](https://github.com/eriveltonguedes/avl_sis/issues) para registrar suas questões, compartilhar sugestões e contribuir com o aprimoramento do projeto. Toda contribuição é bem-vinda!
+
+Este é um ambiente em constante evolução. 
