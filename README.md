@@ -20,6 +20,3 @@ Este é um ambiente em constante evolução. A documentação nem sempre acompan
 -infelizmente não existe um código que possa reproduzir os dados de Atlas de anos anteriores. Isto decorre de diversos fatores, mas principalmente por revisões de dados pelas diversas fontes originais (em especial, IBGE e Datasus) e também por melhorias nos códigos de processamento e análise. Em cada ano reprocessamos o conjunto de dados integral, de forma a minimizar erros e retrabalho;
 -as populações utilizadas nos cálculos das taxas encontram-se na pasta pop/
 
-
-
-
